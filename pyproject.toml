@@ -1,0 +1,11 @@
+[project]
+name = "klassenarbeit-loeser"
+version = "0.1.0"
+description = "Agent, der MINT-Klassenarbeiten aus PDFs löst"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents[cloud]>=1.1,<2",
+]
+
+[tool.mistralai.agents]
+entrypoint = "main:agent"
